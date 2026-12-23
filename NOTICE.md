@@ -1,0 +1,10 @@
+# Third-party notices
+
+This is an independent port, not an official release by the upstream projects. See [LICENSE](LICENSE) for scope.
+
+- [anikinmd/zephyr-serprog](https://github.com/anikinmd/zephyr-serprog/tree/18f51f0aef2c2539b5755db6b3041076c4a0ef2b): Copyright 2026 Mikhail Anikin. [Notice](licenses/zephyr-serprog.txt) and [Apache-2.0](licenses/Apache-2.0.txt). Changes include the USBX transport, block-based serprog processing, SPI1 implementation, pin-state control and SWD mailbox.
+- [WeAct Studio STM32U585Cx CoreBoard](https://github.com/WeActStudio/WeActStudio.STM32U585Cx_CoreBoard/tree/94746ddc3c6f12ee7172ebee0e9cbdc9470fb7a3/Examples/01-RTC): board support and Keil template. The build helper obtains the pinned upstream tree locally. It adds the SPI/serprog files, enables SRAM clocks and SOF, and configures USB strings, pool size, transfer buffers and tick source. Core startup/clock configuration adapted from the ST example, Copyright (c) 2024 STMicroelectronics. All rights reserved.
+- Arm CMSIS: Copyright (c) 2009–2022 Arm Limited. All rights reserved. [Apache-2.0](licenses/Apache-2.0.txt). ST device support: [ST CMSIS notice](licenses/ST-CMSIS.txt). STM32U5 HAL: Copyright (c) 2021 STMicroelectronics. All rights reserved. [ST HAL notice](licenses/ST-HAL.txt), [BSD-3-Clause](licenses/BSD-3-Clause.txt).
+- Microsoft Azure RTOS USBX: Copyright (c) Microsoft Corporation. All rights reserved. The firmware images are for STM32U585 hardware only. Keep the [Microsoft license terms](licenses/Azure-RTOS.txt) and [licensed hardware list](licenses/LICENSED-HARDWARE.txt) with redistributed images. USBX is not offered separately or relicensed under Apache-2.0. The upstream USBX library is not modified; local application configuration changes are described above.
+
+The USB descriptor uses a fixed example serial string shared by builds, not a physical device UID. The sample USB identifiers are not a grant of rights to use a vendor's identifiers in a commercial product. Python, pySerial, OpenOCD and the proprietary build/programming tools are not bundled.
